@@ -1,0 +1,99 @@
+/*-----------------------------------------------------------------------------------
+
+    Template Name: HTML 5 Exelple Template
+    Template URI: http://exampleURL.com
+    Description: This is the description of website
+    Author: Yeasin Arafat
+    Author URI: http://yeasinarafat.rf.gd
+    Version: 1.0
+-----------------------------------------------------------------------------------*/
+.main-content {
+    position: relative;
+    max-width: fit-content;
+    width: min-content;
+    margin: auto;
+    margin-top: 250px;
+    margin-bottom: 250px;
+}
+.main-img{
+    max-width: 550px;
+    margin: auto;
+}
+.single-service img {
+    position: absolute;
+    max-width: 110px;
+    transition: 0.3s;
+}
+.single-service img:hover {
+    transform: scale(1.2);
+}
+.single-service p {
+    position: absolute;
+    font-size: 15px;
+    line-height: 22px;
+    color: #000;
+    text-align: center;
+    display: none;
+}
+.single-service p.hover{
+    display: unset;
+}
+
+
+img.img-1 {
+    position: absolute;
+    top: 10%;
+    left: 41%;
+}
+img.img-2 {
+    top: 30%;
+    right: 8%;
+}
+img.img-3 {
+    top: 28%;
+    left: 16%;
+}
+img.img-4 {
+    top: 60%;
+    left: 12%;
+}
+img.img-5 {
+    top: 60%;
+    right: 10%;
+}
+img.img-6 {
+    bottom: 12%;
+    right: 42.5%;
+    max-width: 80px;
+}
+
+p.para-1 {
+    max-width: 450px;
+    top: -32%;
+    left: 9%;
+}
+p.para-2 {
+    max-width: 350px;
+    top: 12%;
+    right: -66%;
+}
+p.para-3 {
+    top: 6%;
+    left: -51%;
+    max-width: 253px;
+}
+p.para-4 {
+    top: 60%;
+    left: -57%;
+    max-width: 300px;
+}
+p.para-5 {
+    max-width: 300px;
+    bottom: 11%;
+    right: -57%;
+}
+p.para-6 {
+    max-width: 450px;
+    left: 11%;
+    bottom: -31%;
+}
